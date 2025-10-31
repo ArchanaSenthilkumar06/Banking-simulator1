@@ -1,0 +1,4 @@
+TransactionID,Type,FromAccount,ToAccount,Amount,Timestamp,Description
+bd14dae8-b1dd-409e-9b4b-d47aa3fdd0bb,DEPOSIT,,1002,5000.00,2025-10-29T22:04:31.916428700,Initial deposit - Account creation
+ed1aa972-f24e-4c04-90ca-be85afab2db9,DEPOSIT,,1003,2000.00,2025-10-30T21:08:46.473496100,Initial deposit - Account creation
+272082eb-2de8-484c-8e27-7271082f4140,DEPOSIT,,1004,2000.00,2025-10-31T20:36:35.857765800,Initial deposit - Account creation
