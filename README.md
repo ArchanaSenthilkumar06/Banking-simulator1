@@ -64,9 +64,3 @@ The system automatically creates a default admin user for you.
 * **Username:** `admin`
 * **Password:** `admin`
 
-## Project Architecture
-
-This diagram shows how all the `.java` files are organized into logical layers.
-    D -- Uses/Creates --> G
-    E -- Uses/Creates --> H
-    E -- Uses --> J
